@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import profilePic from "@/assets/profile-picture.png.asset.json";
+import profileImage from "../assets/photo_1.jpg";
 import { Button } from "@/components/ui/button";
 import { useEffect, useState, type FormEvent } from "react";
 import {
@@ -23,6 +24,7 @@ export const Route = createFileRoute("/")({
 });
 
 const EMAIL = "pk6568528@gmail.com";
+// const profilePic = "../as"
 const GITHUB = "https://github.com/wd-coder2001";
 const LINKEDIN = "https://www.linkedin.com/in/gh-pavan-kumar2001-dev/";
 const NAV = ["Home", "About", "Services", "Projects", "Contact"];
@@ -110,7 +112,7 @@ function Index() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projects" className={btnAccent}>View My Projects <ArrowRight size={16} /></a>
-              <a href={`mailto:${EMAIL}?subject=Resume%20request`} className={btnGhost}><FileDown size={16} /> Request Resume</a>
+              <a href="https://drive.google.com/file/d/1QU_MUeVecfAczX9bKF5JDfJMzYW5_Ab3/view?usp=drive_link" className={btnGhost}><FileDown size={16} /> Request Resume</a>
               <a href="#contact" className={btnGhost}>Contact Me</a>
             </div>
             <div className="mt-8 flex gap-3">
@@ -121,7 +123,7 @@ function Index() {
           <div className="reveal relative mx-auto aspect-square w-full max-w-sm">
             <div className="absolute inset-0 rounded-full bg-accent" />
             <div className="absolute inset-6 overflow-hidden rounded-full bg-primary/90 ring-8 ring-accent/40">
-              <img src={profilePic.url} alt="G H PavanKumar" className="h-full w-full object-cover object-top" />
+              <img src={profileImage} alt="G H PavanKumar" className="h-full w-full object-cover object-top" />
             </div>
             <div className="floaty absolute right-0 top-10 rounded-xl bg-card px-3 py-3 text-card-foreground shadow-card sm:-right-2 sm:px-4">
               <p className="font-display text-sm font-bold">MERN Stack</p>
@@ -200,7 +202,7 @@ function About() {
           <div className="absolute inset-0 rounded-full border-2 border-dashed border-primary/40" />
           <div className="absolute inset-8 rounded-full bg-accent" />
           <div className="absolute inset-10 overflow-hidden rounded-full ring-8 ring-primary/20">
-            <img src={profilePic.url} alt="G H PavanKumar" className="h-full w-full object-cover object-top" />
+            <img src={profileImage} alt="G H PavanKumar" className="h-full w-full object-cover object-top" />
           </div>
         </div>
         <div className="reveal">
